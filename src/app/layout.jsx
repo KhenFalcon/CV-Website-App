@@ -1,4 +1,4 @@
-import '../../index.css'
+import './css/index.css'
 
 export const metadata = {
   title: 'CV Website',

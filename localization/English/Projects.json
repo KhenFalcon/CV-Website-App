@@ -2,7 +2,7 @@
     "projects": [
         {
             "name": "CV Website",
-            "description": "(WIP) This project is the website that you are seeing now. It is a complete website I built to showcase my professional skills and experience; it is built using React, Next.js, and TypeScript; and I added a translation to Japanese myself (without AI), which are stored via .json files. It uses a context provider to pass the current localization throughout the website. The background is made from pictures that I took in various real-life locations I went to while I was on break in Japan. The website itself is stored on github and deployed on Vercel.",
+            "description": "(WIP) This project is the website that you are seeing now. It is a complete website I built to showcase my personal skills and experience; it is built using React, Next.js, and TypeScript; and I added a translation to Japanese myself (without AI), which are stored via .json files. It uses a context provider to pass the current localization throughout the website. The background is made from pictures that I took in various real-life locations I went to while I was on break in Japan. The website itself is stored on github and deployed on Vercel.",
             "github": "https://github.com/KhenFalcon/CV-Website-App"
         },
         {
