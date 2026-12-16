@@ -10,6 +10,8 @@ export default function Gallery({ images }: { images: GalleryItem[] }) {
     <ImageGallery
       ref={galleryRef}
       items={images}
+      autoPlay={true}
+      slideInterval={5000}
       onSlide={(index) => console.log("Slid to", index)}
     />
   );

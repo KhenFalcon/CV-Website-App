@@ -2,18 +2,18 @@
     "projects": [
         {
             "name": "CV Website",
-            "description": "(WIP) This website that you are seeing now. It is a website I built to showcase my skills and experience. It is built using React, Next.js, and TypeScript. The translations was done myself (without AI) and are stored via .json files, and uses a context provider to pass it throughout the website. The website itself is stored on github and deployed on Vercel.",
+            "description": "(WIP) This project is the website that you are seeing now. It is a complete website I built to showcase my professional skills and experience; it is built using React, Next.js, and TypeScript; and I added a translation to Japanese myself (without AI), which are stored via .json files. It uses a context provider to pass the current localization throughout the website. The background is made from pictures that I took in various real-life locations I went to while I was on break in Japan. The website itself is stored on github and deployed on Vercel.",
             "github": "https://github.com/KhenFalcon/CV-Website-App"
         },
         {
             "name": "Wi-Fi Monitor",
-            "description": "A program that monitors the status of your Wi-Fi connection. It is very straightforward, in that the only functionality it does is to display a toast notification whenever your Wi-Fi connection status changes. It uses Python and I built it as a way to test making fully executable programs.",
+            "description": "This project is a program that monitors the status of your Wi-Fi connection. It is very straightforward, in that the only functionality it does is to display a toast notification whenever your Wi-Fi connection status changes. It is 99% coded in Python and I built it as a way to test making fully executable programs.",
             "github": "https://github.com/KhenFalcon/WiFi-Monitor"
         },
         {
-            "name": "Maze Generator",
-            "description": "(WIP) A program that builds a random maze given a set size. It uses Java and JavaFX to create the maze and display it. The maze itself is generated recursively, starting with a random solution paths, then adding random walls around it.",
-            "github": "https://github.com/KhenFalcon/Maze-Generator-Project"
+            "name": "Recipe Website and Archive",
+            "description": "This project was a final course project while I attended UGA. It is a java-web app that acts as a website archive for cooking recipes. (Hypothetical) users are able to view recipes, the necessary ingredients, directions, etc.; bookmark specific recipes; post their own original recipes; as well as use an AI search engine to find specific recipes. Another planned function (that was sadly not implemented in time) was the ability for a user to have their own \"pantry\", where they can keep track of ingredients that they own and search for recipes based on what ingredients they had available. Unfortunately, my group ran out of time before this part was able to be fully implemented. This project is coded mostly out of java, but also uses and mustache (for the front-end) and requires the host to use Docker and SQL for database management.",
+            "github": "https://github.com/KhenFalcon/P3_cooking_recipes"
         }
     ]
 }
