@@ -1,18 +1,18 @@
 {
     "projects": [
         {
-            "name": "CV asd",
-            "description": "(WIP) This website that you are seeing now. It is a website I built to showcase my skills and experience. It is built using React, Next.js, and TypeScript. The translations was done myself (without AI) and are stored via .json files, and uses a context provider to pass it throughout the website. The website itself is stored on github and deployed on Vercel.",
+            "name": "履歴書のウェブサイト",
+            "description": "(WIP) このプロジェクトはあなた方が見ているウェブサイトです。僕の体験とスキルを見せるために作りました。ウェブサイトはReactとNext.jsとTypeScriptで作られて、僕は僕で（辞書あり、AI無し）翻訳を作って、.jsonのファイルに保存しています。現在の翻訳はコンテキストプロバイダでウェブサイトの中で流れられています。背景は僕が日本に留学してる間にとった写真です。ウェブサイトはGitHubに保存されていて、Vercelに敷かれています。",
             "github": "https://github.com/KhenFalcon/CV-Website-App"
         },
         {
-            "name": "Wi-Fi waffwa",
-            "description": "A program that monitors the status of your Wi-Fi connection. It is very straightforward, in that the only functionality it does is to display a toast notification whenever your Wi-Fi connection status changes. It uses Python and I built it as a way to test making fully executable programs.",
+            "name": "Wi-Fiのモニター",
+            "description": "このプロジェクトはWi-Fiのステイタスをモニターするプログラムです。これは簡単にいえば、Wi-Fiのステイタスが変わる時、Toastのとどけを作って見せます。僕はこのプロジェクトをPythonの99%で作って、実行可能な（仏に使える)アプリを作させるために作って試しました。",
             "github": "https://github.com/KhenFalcon/WiFi-Monitor"
         },
         {
-            "name": "Maze fawfawf",
-            "description": "(WIP) A program that builds a random maze given a set size. It uses Java and JavaFX to create the maze and display it. The maze itself is generated recursively, starting with a random solution paths, then adding random walls around it.",
+            "name": "料理法のウェブサイトとアーカイブ",
+            "description": "このプロジェクトはUGAからクラスの最後のプロジェクトです。食事のレシピのウェブサイトとアーカイブみたいなJava‐Webアップです。仮定のユーザーは料理法の材料を見るし、指図（使用法）を見るし、保存するし、新しい料理法を作れます。\n他に作りたかった機能は（時間が足りんかった）ユーザーが「パントリー」を作れる機能です。この「パントリー」で、ユーザーは持っている材料を記録するし、持っている材料だけで作れる料理法を調べられます。残念なことに、僕のグループは時間が足りなくて、作りませんでした。\nこのプロジェクトは大体Javaで作らせるけど、フロントエンドがMustacheを使っていて、ホストがDockerとSQLを使いなきゃいけません。",
             "github": "https://github.com/KhenFalcon/Maze-Generator-Project"
         }
     ]
